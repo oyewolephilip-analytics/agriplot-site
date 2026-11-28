@@ -21,4 +21,4 @@ Building a complete auth system from scratch — user registration, login valida
 Database schema included as `database.sql` in this repo (exported via phpMyAdmin). [Note: confirm no real/test personal data is in this file before it's public]
 
 ## Status
-✅ Live and functional — [add if still adding features]
+✅ Live, functional and still adding features
