@@ -6,10 +6,9 @@ A landing page and authentication system built for an agricultural platform conc
 https://oyewole-philip.infinityfree.me/?i=1
 
 ## Features
-- Landing page introducing the agricultural platform [confirm: what does the platform actually offer — farmer marketplace? produce listings? something else?]
+- Landing page introducing the agricultural platform 
 - Complete authentication flow: sign up, login, session handling
-- [Add: any dashboard, farmer/buyer roles, produce listing, etc. if present]
-- MySQL database for user accounts and [other data — confirm]
+- MySQL database for user accounts 
 
 ## Tech Stack
 HTML5, CSS3, PHP, MySQL (hosted on InfinityFree)
@@ -18,7 +17,7 @@ HTML5, CSS3, PHP, MySQL (hosted on InfinityFree)
 Building a complete auth system from scratch — user registration, login validation, and session management — connected to a real MySQL database, rather than a static frontend-only demo. This was my first project combining server-rendered PHP with a working live database, without relying on JavaScript for functionality.
 
 ## Database
-Database schema included as `database.sql` in this repo (exported via phpMyAdmin). [Note: confirm no real/test personal data is in this file before it's public]
+Database schema included as `database.sql` in this repo (exported via phpMyAdmin). 
 
 ## Status
 ✅ Live, functional and still adding features
